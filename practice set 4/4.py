@@ -1,0 +1,16 @@
+"""
+What will be the length of following set s: s = set() s.add(20) s.add(20.0) s.add('20') 
+# length of s after these operations?
+
+"""
+
+s=set()
+s.add(20)
+s.add(20.0)
+s.add("20")
+
+print(len(s)) #2
+
+# 20 and 20.0 are equal, so the set keeps only one of them.
+# "20" is a string, so the set keeps it too.
+# The final length is 2.
